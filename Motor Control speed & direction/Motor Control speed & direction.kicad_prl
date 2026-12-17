@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 25,
+    "active_layer": 0,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
@@ -23,7 +23,7 @@
       "keepouts": true,
       "lockedItems": false,
       "otherItems": true,
-      "pads": true,
+      "pads": false,
       "text": true,
       "tracks": true,
       "vias": true,
@@ -94,12 +94,12 @@
     "col_widths": [
       186,
       171,
+      124,
+      100,
       112,
-      79,
+      126,
       112,
-      112,
-      112,
-      83,
+      106,
       112,
       112
     ],
